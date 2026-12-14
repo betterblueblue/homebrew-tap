@@ -1,9 +1,9 @@
 cask "blue-editor" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.3.2"
-  sha256 arm:   "642dfab8cbbc22846133ce94db99e09c18b8c171926d1f4341a931ea179a5e8b",
-         intel: "5e0be3f7d182397b889f75559f6a165a4eecb43785a56252e13f6efd06b393e8"
+  version "1.3.3"
+  sha256 arm:   "225507222e085bba7dca0aaaba616390e0f7b018fd55ed41e0b15761a25faabf",
+         intel: "88b379752a862e45f12ecd46eb4fa0f2a44dadeb3f6970ed640ff98606ab6fef"
 
   url "https://github.com/betterblueblue/blue-editor/releases/download/v#{version}/Blue-Editor_#{version}_#{arch}.dmg"
   name "Blue Editor"
@@ -18,10 +18,9 @@ cask "blue-editor" do
   app "Blue Editor.app"
 
   caveats <<~EOS
-    Blue Editor 目前尚未代码签名。若首次打开被 macOS 拦截，可在安装时加 --no-quarantine：
-      brew install --cask --no-quarantine blue-editor
-    或安装后清除隔离属性：
-      xattr -cr "/Applications/Blue Editor.app"
+    Blue Editor 使用本地临时签名，尚未通过 Apple 公证。
+    如果首次打开被 macOS 拦截，请先尝试打开一次，
+    再前往「系统设置 → 隐私与安全性」选择「仍要打开」。
   EOS
 
   zap trash: [
