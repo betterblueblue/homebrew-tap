@@ -1,9 +1,9 @@
 cask "blue-editor" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.8.0"
-  sha256 arm:   "b0b437f2ec652929c2097c6f012553d3a83c24160afd166b1d69d9ea9c23289a",
-         intel: "94c25d6ef036eb8f214e1baffc33bf1ef7416646a484ddd7036ade41f62d1b05"
+  version "1.8.1"
+  sha256 arm:   "6df7f9b3702c83c61004ce25f669c0dece53b9ef41f061e2787ccd8839112904",
+         intel: "03f85ca9fdfeba350e298d4cd1eaec815d371b301b6a2f960f387c343c70db6f"
 
   url "https://github.com/betterblueblue/blue-editor/releases/download/v#{version}/Blue-Editor_#{version}_#{arch}.dmg"
   name "Blue Editor"
